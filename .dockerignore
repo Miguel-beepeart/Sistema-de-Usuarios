@@ -1,0 +1,7 @@
+target/
+.git/
+.vscode/
+.idea/
+*.class
+banco.db
+*.db
